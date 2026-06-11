@@ -25,3 +25,5 @@ Hosted using Hugging Face Spaces
 - Model training  
 - Image preprocessing  
 - Deployment of ML model  
+
+Project maintained by Ram Sai Kumar
